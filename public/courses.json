@@ -1,0 +1,26 @@
+[
+    {
+        "title": "Java",
+        "duration": "60days",
+        "faculty": "Mr. Adhan",
+        "image": "Java.png"
+    },
+    {
+        "title": "Oracle",
+        "duration": "2 Months",
+        "faculty": "Real Time Expert",
+        "image": "oracle.png"
+    },
+    {
+        "title": "Power BI",
+        "duration": "4 Months",
+        "faculty": "Mr. Bagnar Raju",
+        "image": "power-bi.png"
+    },
+    {
+        "title": "Python",
+        "duration": "4 Months",
+        "faculty": "Mr. Kishan",
+        "image": "python.png"
+    }
+]

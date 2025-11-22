@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Document</title>
+     <script>
+          function DataOperation(obj, e, list, ob){
+               console.log(`Id=${obj.id}\nX=${e.clientX}\nCtrlKey=${e.ctrlKey}`);
+               console.log(list);
+               console.log(ob);
+          }
+     </script>
+</head>
+<body>
+     
+
+     <button onclick="DataOperation(this, event, ['John', 'David'], {Name:'TV'})" id="btnInsert">Insert</button>
+     <button onclick="DataOperation(this, event, ['Delhi', 'Hyd'], {Rate:4.2})" id="btnUpdate">Update</button>
+</body>
+</html>

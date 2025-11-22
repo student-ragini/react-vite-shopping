@@ -1,0 +1,7 @@
+
+
+.form-background {
+    background-image: url("public/travel.jpg");
+    background-size: cover;
+    padding: 20px;
+}

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Document</title>
+     <script>
+         function NavClick(){
+            alert("Navbar Clicked");
+         }
+         function SearchClick(e){
+           e.stopPropagation();
+           alert("Search Clicked");
+         }
+     </script>
+</head>
+<body>
+    <nav onclick="NavClick()" style="border:1px solid black; padding: 20px;">
+        <span>Amazon</span>
+        <button onclick="SearchClick(event)">Search</button>
+    </nav>
+</body>
+</html>
